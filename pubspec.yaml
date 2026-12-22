@@ -1,0 +1,32 @@
+name: speakup_ai
+description: Personal offline-first voice and English training app.
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.4.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  flutter_riverpod: ^2.6.1
+  record: ^6.0.0
+  just_audio: ^0.10.0
+  permission_handler: ^11.3.1
+  path_provider: ^2.1.5
+  sqflite: ^2.4.1
+  path: ^1.9.1
+  shared_preferences: ^2.3.5
+  flutter_tts: ^4.2.2
+  http: ^1.2.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/data/

@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "daily_routine": [
+    {"id":"breathing","title":"Breathing reset","minutes":3,"category":"vocal"},
+    {"id":"humming","title":"Gentle humming","minutes":2,"category":"vocal"},
+    {"id":"lip_trills","title":"Lip trills","minutes":2,"category":"vocal"},
+    {"id":"articulation","title":"Articulation","minutes":3,"category":"vocal"},
+    {"id":"reading","title":"Read aloud","minutes":5,"category":"english"}
+  ],
+  "safety": "Keep all exercises comfortable. Stop if you experience pain, dizziness or vocal strain."
+}
