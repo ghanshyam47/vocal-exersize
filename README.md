@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # SpeakUp AI – Personal Android Edition
 
 An offline-first, single-user Flutter app for gentle vocal exercises and English speaking practice.
@@ -118,3 +119,6 @@ The AAB is not directly installable by tapping it on a phone. Use the APK for di
 Codemagic builds the app in the cloud; it does not provide a live Android emulator that behaves like a phone in your browser. To test on a physical phone, download the APK and install it. You can also use Android Studio locally for emulator testing.
 
 Cloud build services may have account, usage or billing limits; check the current plan before starting builds.
+=======
+# vocal-exersize
+>>>>>>> 789221d9215b5679261502cd1348a3a5391752d9
